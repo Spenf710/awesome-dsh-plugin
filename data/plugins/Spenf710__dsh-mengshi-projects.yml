@@ -1,0 +1,6 @@
+url: https://github.com/Spenf710/dsh-mengshi-projects
+name: Spenf710/dsh-mengshi-projects
+category: workflow
+description:
+  en: Project cockpit panel that treats one Markdown ledger in a folder as the single source of truth, with a one-screen today view, panorama and per-domain views, grid and list layouts, project creation through a new DSH session, and a drawer for assets, todos, timeline, sessions, rename and delete.
+  zh: 以文件夹里的一份 Markdown 台账为唯一数据源的项目台面板：今日一屏、全景与按域视图、网格/列表切换，新建项目会开一个 DSH 会话按规则建目录与 README，抽屉含资产、待办、时间线、会话、改名与删除。
